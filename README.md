@@ -109,11 +109,6 @@ Software Developer & Researcher in Artificial Intelligence and Data Processing
 
 ۴. گواهینامه پیشرفته SQL (Advanced SQL) – HackerRank
 
-## زبان‌ها
-
-- فارسی
-- انگلیسی
-
 ## اطلاعات تماس
 
 - **نام:** سبحان حسین‌زاده
@@ -139,10 +134,10 @@ Member of the Scientific Association of Computer Engineering at Hakim Toos Unive
 
 - **Degree:** Bachelor's Degree in Computer Engineering
 - **University:** Hakim Toos University
-- \*\*October 2024 -
+- **October 2024 - Now**
 - **Member of the Scientific Association of Computer Engineering**
 
-## 💼 Work Experience & Professional Activities
+## Work Experience & Professional Activities
 
 ### 1. Data Science Teaching Assistant
 
@@ -164,7 +159,7 @@ Member of the Scientific Association of Computer Engineering at Hakim Toos Unive
 - Contributed to the development of an automatic vehicle license plate recognition system.
 - Participated in the development of a face recognition system.
 
-## 🚀 Projects
+## Projects
 
 ### 1. Intelligent School Management System
 
@@ -184,9 +179,9 @@ Participated in the development of an e-commerce website using the following tec
 
 **Website:** https://kharazielsa.ir
 
-**Project Repository:** https://github.com/sobhan05h/projectelsa
+**Project Repository:** https://github.com/sobhan05h/Introducing-Elsa
 
-## 🛠️ Technical Skills & Expertise
+## Technical Skills & Expertise
 
 **Software Development & Programming**
 
@@ -211,26 +206,19 @@ Participated in the development of an e-commerce website using the following tec
 - GitHub
 - Docker
 
-## 📜 Certificates
+## Certificates
 
 1. Data Analysis Specialist Certificate – i3center
 2. Python Development Certificate – i3center
 3. Google Data Analytics Certificate – Google
 4. Advanced SQL Certificate – HackerRank
 
-## 🌐 Languages
-
-- Persian
-- English
-
 ## 📞 Contact Information
 
 - **Name:** Sobhan Hosseinzade
-- **Date of Birth:** December 13, 2005
-- **Phone:** 0991 96 66 206
+- **Phone:** 09919666206
 - **Location:** Mashhad, Razavi Khorasan, Iran
 - **Email:** sobhan.h.2005@gmail.com
-- **GitHub:** [github.com/sobhan05h](https://github.com/sobhan05h)
 
 ---
 
