@@ -13,9 +13,7 @@ Software Developer & Researcher in Artificial Intelligence and Data Processing
 
 ---
 
-# 🇮🇷 رزومه فارسی
-
-## 👨‍💻 درباره من
+## درباره من
 
 دانشجوی مهندسی کامپیوتر و توسعه‌دهنده نرم‌افزار با تجربه عملی در برنامه‌نویسی، تحلیل و پردازش داده و علم داده.
 
@@ -25,15 +23,14 @@ Software Developer & Researcher in Artificial Intelligence and Data Processing
 
 عضو انجمن علمی مهندسی کامپیوتر دانشگاه حکیم طوس.
 
-## 🎓 سوابق تحصیلی
+## سوابق تحصیلی
 
 - **مقطع:** کارشناسی مهندسی کامپیوتر
 - **دانشگاه:** دانشگاه حکیم طوس
-- **شروع تحصیل:** مهر ۱۴۰۳
-- **وضعیت:** در حال تحصیل
-- **فعالیت دانشگاهی:** عضو انجمن علمی مهندسی کامپیوتر دانشگاه
+- **مهر ۱۴۰۳ - اکنون**
+- **عضو انجمن علمی مهندسی کامپیوتر دانشگاه**
 
-## 💼 سوابق کاری و فعالیت حرفه‌ای
+## سوابق کاری و فعالیت حرفه‌ای
 
 ### ۱. کمک مدرس علم داده (Data Science Teaching Assistant)
 
@@ -55,7 +52,7 @@ Software Developer & Researcher in Artificial Intelligence and Data Processing
 - طراحی سیستم پلاک‌خوان خودکار خودرو.
 - مشارکت در توسعه سیستم تشخیص چهره.
 
-## 🚀 پروژه‌ها
+## پروژه‌ها
 
 ### ۱. سامانه هوشمند مدیریت مدارس
 
@@ -75,9 +72,9 @@ Software Developer & Researcher in Artificial Intelligence and Data Processing
 
 **لینک وب‌سایت:** https://kharazielsa.ir
 
-**مخزن پروژه:** https://github.com/sobhan05h/projectelsa
+**مخزن پروژه:** https://github.com/sobhan05h/Introducing-Elsa
 
-## 🛠️ مهارت‌ها و تخصص‌های فنی
+## مهارت‌ها و تخصص‌های فنی
 
 **توسعه نرم‌افزار و برنامه‌نویسی**
 
@@ -102,7 +99,7 @@ Software Developer & Researcher in Artificial Intelligence and Data Processing
 - GitHub
 - Docker
 
-## 📜 مدارک و گواهینامه‌ها
+## مدارک و گواهینامه‌ها
 
 ۱. گواهینامه تخصصی تحلیل داده (Data Analysis Specialist) – مؤسسه i3center
 
@@ -112,25 +109,23 @@ Software Developer & Researcher in Artificial Intelligence and Data Processing
 
 ۴. گواهینامه پیشرفته SQL (Advanced SQL) – HackerRank
 
-## 🌐 زبان‌ها
+## زبان‌ها
 
 - فارسی
 - انگلیسی
 
-## 📞 اطلاعات تماس
+## اطلاعات تماس
 
 - **نام:** سبحان حسین‌زاده
-- **تاریخ تولد:** ۱۳۸۴/۰۹/۲۲
-- **شماره تماس:** 0991 96 66 206
+- **شماره تماس:** 09919666206
 - **محل سکونت:** مشهد، خراسان رضوی، ایران
 - **ایمیل:** sobhan.h.2005@gmail.com
-- **GitHub:** [github.com/sobhan05h](https://github.com/sobhan05h)
 
 ---
 
-# 🇬🇧 English Resume
+# English
 
-## 👨‍💻 About Me
+## About Me
 
 Computer Engineering student and Software Developer with practical experience in programming, data analysis, data processing, and data science.
 
@@ -140,13 +135,12 @@ Experienced in team-based projects, particularly in artificial intelligence, mac
 
 Member of the Scientific Association of Computer Engineering at Hakim Toos University.
 
-## 🎓 Education
+## Education
 
 - **Degree:** Bachelor's Degree in Computer Engineering
 - **University:** Hakim Toos University
-- **Start Date:** October 2024
-- **Status:** Currently Studying
-- **Academic Activity:** Member of the Scientific Association of Computer Engineering.
+- \*\*October 2024 -
+- **Member of the Scientific Association of Computer Engineering**
 
 ## 💼 Work Experience & Professional Activities
 
